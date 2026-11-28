@@ -75,7 +75,8 @@ startup
 	//Settings
 	settings.Add("storyStart", false, "Only start timer when starting a story.");
 	settings.Add("NG+", false, "Start timer when selecting first stage of a completed story (NG+).", "storyStart");
-	settings.Add("huntingTimer", false, "Allow the use of loadless if category is set improperly.");
+	settings.Add("huntingTimer", false, "Force use of hunting timing method.");
+	settings.SetToolTip("huntingTimer", "The script will use this automatically when the category and game are set properly, but it can also be forcefully enabled here.");
 	settings.Add("timeIGT", false, "Use legacy IGT timing.");
 	settings.Add("combinedHunting", false, "Only add up hunting levels (Combined hunting).");
 	settings.Add("no280", false, "Don't count Route 280 as part of Rouge stages.", "combinedHunting");
